@@ -1,4 +1,3 @@
-# Idea
 The idea for this app came from me playing my first game as DM using the D&D Starter Set - Lost Mine of Phandelver. Not only did planning and setting up the game involve tons of paper and sticky notes and memorization on my part, but also when running the game I found myself flipping back and forth between pages and trying to find how different things work. It just felt like I wasted a lot of time and table space. So I decided to create a tool to help myself build future games and help me run all the encounters quickly and efficiently. 
 
 # Breakdown
