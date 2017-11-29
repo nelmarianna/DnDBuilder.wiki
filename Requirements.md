@@ -44,7 +44,9 @@ roll20 || <br />
 Fantasy Grounds  <br />
 
 
-### Q7. Please explain why you would choose to use or not use technology when planning or running your game.
+### Q7. Do you prefer:
+Paper character sheets - 80% <br />
+Digital character sheets - 20% <br />
 
 
  
