@@ -1,2 +1,4 @@
 To gather my first set of requirements I began with a simple google form that I posted in a D&D subreddit. https://goo.gl/forms/KHDJo4RLKADsffWg1
 I got a lot of responses right away, the community was very helpful! The questions I wrote were very open ended yet still specific enough that I can get concrete answers. I chose to write the questions this way so that I can get a sense of how D&D players plan and run their games. The answers I got were quite diverse but most said the same thing. For example I learned that a lot of DM's already use either a laptop or tablet or phone to help them run their games, however they don't have a unified app that they use, mostly the use of their tech is to do quick look ups, or note taking application.
+
+After analyzing the results of the form I've found out the following:
